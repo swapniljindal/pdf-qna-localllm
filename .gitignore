@@ -1,0 +1,13 @@
+node_modules/
+.demo-profile/
+demo-videos/
+demo-screenshots/
+demo.mp4
+*.pdf
+
+.DS_Store
+*.log
+.env
+.env.local
+.vscode/
+.idea/
